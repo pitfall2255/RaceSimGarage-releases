@@ -1,0 +1,630 @@
+{
+ "version": 1,
+ "updated": "2026-12-10",
+ "channels": [
+  {
+   "name": "Jimmy Broadbent",
+   "url": "https://www.youtube.com/@Jimmy_Broadbent",
+   "lang": "en",
+   "kinds": [
+    "races"
+   ],
+   "games": [
+    "iracing",
+    "beamng",
+    "ac"
+   ],
+   "desc": {
+    "en": "One of the biggest sim racing creators: iRacing, BeamNG, NASCAR, setup roasts and real racing.",
+    "nl": "Een van de grootste simrace-makers: iRacing, BeamNG, NASCAR, setups beoordelen en echt racen."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Dave Cam",
+   "url": "https://www.youtube.com/channel/UCnwafXeJvjNzMttB1ptFPnQ",
+   "lang": "en",
+   "kinds": [
+    "races"
+   ],
+   "games": [
+    "iracing"
+   ],
+   "desc": {
+    "en": "\"Sim racer first\": close, clean racing in iRacing and other sims.",
+    "nl": "\"Eerst simracer\": spannend en netjes racen in iRacing en andere sims."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Sim Racing Garage",
+   "url": "https://www.youtube.com/channel/UCT_50ZiRFWSm7oziV1OZloQ",
+   "lang": "en",
+   "kinds": [
+    "reviews"
+   ],
+   "games": [],
+   "desc": {
+    "en": "In-depth hardware reviews by Barry Rowland.",
+    "nl": "Uitgebreide hardwarereviews door Barry Rowland."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Boosted Media",
+   "url": "https://www.youtube.com/@boostedmedia",
+   "lang": "en",
+   "kinds": [
+    "reviews"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Detailed reviews of wheelbases, wheels, pedals and cockpits.",
+    "nl": "Uitgebreide reviews van stuurbases, sturen, pedalen en cockpits."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Suellio Almeida",
+   "url": "https://www.youtube.com/@SuellioAlmeida",
+   "lang": "en",
+   "kinds": [
+    "tips"
+   ],
+   "games": [
+    "iracing"
+   ],
+   "desc": {
+    "en": "Sim racer turned pro driver and coach: driving tips and analysis.",
+    "nl": "Van simracer tot echte coureur en coach: rijtips en analyses."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Aris.Drives",
+   "url": "https://www.youtube.com/c/ArisDrives",
+   "lang": "en",
+   "kinds": [
+    "tips",
+    "races"
+   ],
+   "games": [
+    "ac",
+    "acc"
+   ],
+   "desc": {
+    "en": "Former Assetto Corsa physics developer: long streams about car handling, plus community races.",
+    "nl": "Voormalig fysica-ontwikkelaar van Assetto Corsa: lange streams over rijgedrag, plus communityraces."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Jardier",
+   "url": "https://www.youtube.com/jardier",
+   "lang": "en",
+   "kinds": [
+    "races",
+    "tips"
+   ],
+   "games": [
+    "acc",
+    "lmu"
+   ],
+   "desc": {
+    "en": "ACC specialist: races, challenges, beginner tips and setup roasts.",
+    "nl": "ACC-specialist: races, uitdagingen, tips voor beginners en setups beoordelen."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Super GT",
+   "url": "https://www.youtube.com/@Super_GT",
+   "lang": "en",
+   "kinds": [
+    "races"
+   ],
+   "games": [
+    "iracing",
+    "acc"
+   ],
+   "desc": {
+    "en": "Fast sim racing since 2011, plus karting and real cars.",
+    "nl": "Snel simracen sinds 2011, plus karten en echte auto's."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Driver61 Sim Racing",
+   "url": "https://www.youtube.com/channel/UCJp_E2Jf_NdWTWAEHWiVTNQ",
+   "lang": "en",
+   "kinds": [
+    "tips"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Coaching by Scott Mansell: technique, braking, overtaking and lap analysis.",
+    "nl": "Coaching door Scott Mansell: techniek, remmen, inhalen en rondeanalyses."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Dan Suzuki",
+   "url": "https://www.youtube.com/@DanSuzuki",
+   "lang": "en",
+   "kinds": [
+    "tips",
+    "reviews",
+    "races"
+   ],
+   "games": [
+    "iracing"
+   ],
+   "desc": {
+    "en": "iRacing guides, reviews and racing.",
+    "nl": "iRacing-uitleg, reviews en races."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Coach Dave Academy",
+   "url": "https://www.youtube.com/coachdaveacademy",
+   "lang": "en",
+   "kinds": [
+    "tips"
+   ],
+   "games": [
+    "acc",
+    "iracing",
+    "lmu"
+   ],
+   "desc": {
+    "en": "Setups, track guides, onboard laps and pro insights.",
+    "nl": "Setups, circuituitleg, onboardrondes en tips van profs."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "GamerMuscle",
+   "url": "https://www.youtube.com/@GamerMuscleVideos",
+   "lang": "en",
+   "kinds": [
+    "reviews",
+    "races"
+   ],
+   "games": [
+    "ac",
+    "raceroom",
+    "lmu",
+    "iracing"
+   ],
+   "desc": {
+    "en": "Sim racing, VR and hardware reviews, plus live racing with viewers.",
+    "nl": "Simracen, VR en hardwarereviews, plus live racen met kijkers."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "TraxionGG",
+   "url": "https://www.youtube.com/@TraxionGG",
+   "lang": "en",
+   "kinds": [
+    "news",
+    "reviews"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Racing game news, reviews, hardware buyer's guides and track guides.",
+    "nl": "Nieuws over racegames, reviews, koopgidsen voor hardware en circuituitleg."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Laurence Dusoswa",
+   "url": "https://www.youtube.com/@LaurenceDusoswa",
+   "lang": "en",
+   "kinds": [
+    "reviews",
+    "races"
+   ],
+   "games": [
+    "iracing"
+   ],
+   "desc": {
+    "en": "Long-term hardware reviews and iRacing streams.",
+    "nl": "Langetermijnreviews van hardware en iRacing-streams."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Inside Sim Racing",
+   "url": "https://www.youtube.com/@simracingtonight",
+   "lang": "en",
+   "kinds": [
+    "reviews",
+    "news"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Sim racing show since 2007: reviews, news, tutorials and gear guides.",
+    "nl": "Simraceshow sinds 2007: reviews, nieuws, uitleg en koopgidsen."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Jarno Opmeer",
+   "url": "https://www.youtube.com/@jarnoopmeer",
+   "lang": "en",
+   "kinds": [
+    "races"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Dutch F1 esports world champion.",
+    "nl": "Nederlandse wereldkampioen F1-esports."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Tiametmarduk",
+   "url": "https://www.youtube.com/@Tiametmarduk",
+   "lang": "en",
+   "kinds": [
+    "races"
+   ],
+   "games": [
+    "ac",
+    "ace"
+   ],
+   "desc": {
+    "en": "Assetto Corsa, AC EVO and F1 games.",
+    "nl": "Assetto Corsa, AC EVO en F1-games."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "The Simpit",
+   "url": "https://www.youtube.com/@TheSimpit",
+   "lang": "en",
+   "kinds": [
+    "news",
+    "reviews"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Sim racing news, hardware and software reviews, and a podcast.",
+    "nl": "Simracenieuws, reviews van hardware en software, en een podcast."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Matt Malone",
+   "url": "https://www.youtube.com/channel/UCzx0a_X3EW7I4cm7uedTG6Q",
+   "lang": "en",
+   "kinds": [
+    "races"
+   ],
+   "games": [
+    "iracing"
+   ],
+   "desc": {
+    "en": "iRacing videos and live streams.",
+    "nl": "iRacing-video's en livestreams."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Chris Haye",
+   "url": "https://www.youtube.com/c/ChrisHaye",
+   "lang": "en",
+   "kinds": [
+    "reviews",
+    "races"
+   ],
+   "games": [
+    "ac",
+    "iracing",
+    "raceroom",
+    "rf2"
+   ],
+   "desc": {
+    "en": "Best known for Assetto Corsa mod reviews; also iRacing, rFactor and RaceRoom.",
+    "nl": "Bekend om reviews van Assetto Corsa-mods; ook iRacing, rFactor en RaceRoom."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Kireth",
+   "url": "https://www.youtube.com/@Kireth",
+   "lang": "en",
+   "kinds": [
+    "races"
+   ],
+   "games": [
+    "iracing",
+    "acc"
+   ],
+   "desc": {
+    "en": "Top-level racing in Gran Turismo, iRacing and ACC, plus karting.",
+    "nl": "Racen op hoog niveau in Gran Turismo, iRacing en ACC, plus karten."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Sim It Studios",
+   "url": "https://www.youtube.com/@simitstudios",
+   "lang": "en",
+   "kinds": [
+    "reviews",
+    "races"
+   ],
+   "games": [
+    "iracing",
+    "lmu"
+   ],
+   "desc": {
+    "en": "Honest gear reviews and racing in iRacing and Le Mans Ultimate.",
+    "nl": "Eerlijke reviews van hardware en races in iRacing en Le Mans Ultimate."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "BSimRacing",
+   "url": "https://www.youtube.com/@Bsimracingnews",
+   "lang": "en",
+   "kinds": [
+    "news"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Sim racing news.",
+    "nl": "Simracenieuws."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Simrace Vereniging Nederland",
+   "url": "https://www.youtube.com/@SimRaceVerenigingNederland",
+   "lang": "nl",
+   "kinds": [
+    "community"
+   ],
+   "games": [
+    "iracing",
+    "lmu"
+   ],
+   "desc": {
+    "en": "Dutch sim racing association: national championships and a race school.",
+    "nl": "De Nederlandse simracevereniging: NK-reeksen en een raceschool."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "SimracingNL",
+   "url": "https://www.youtube.com/channel/UCly-3VOCDFn_ezMqyFAB8tw",
+   "lang": "nl",
+   "kinds": [
+    "community"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Online competitions for Dutch-speaking sim racers since 2005.",
+    "nl": "Online competities voor Nederlandstalige simracers, sinds 2005."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "SimRacingHolland",
+   "url": "https://www.youtube.com/channel/UCcfi_yjwCRu3itJhC10_EJg",
+   "lang": "nl",
+   "kinds": [
+    "community"
+   ],
+   "games": [
+    "lmu"
+   ],
+   "desc": {
+    "en": "Championships, sprint series and fun races, mostly in Le Mans Ultimate.",
+    "nl": "Kampioenschappen, sprintseries en funraces, vooral in Le Mans Ultimate."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Netherlands Online Racing",
+   "url": "https://www.youtube.com/@NetherlandsOnlineRacing",
+   "lang": "nl",
+   "kinds": [
+    "community"
+   ],
+   "games": [
+    "acc",
+    "ac",
+    "lmu",
+    "iracing",
+    "raceroom"
+   ],
+   "desc": {
+    "en": "Dutch sim racing community.",
+    "nl": "Nederlandse simrace-community."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "MySimRig",
+   "url": "https://www.youtube.com/@MySimRigNL",
+   "lang": "nl",
+   "kinds": [
+    "reviews"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Tests of wheels, pedals and rigs, plus interviews.",
+    "nl": "Tests van sturen, pedalen en rigs, plus interviews."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "ASRacing",
+   "url": "https://www.youtube.com/channel/UCP9US6PVJ0bJpEZJMcrjSqA",
+   "lang": "de",
+   "kinds": [
+    "reviews"
+   ],
+   "games": [
+    "ams2",
+    "raceroom"
+   ],
+   "desc": {
+    "en": "Automobilista 2 and RaceRoom, hardware tests and DIY projects.",
+    "nl": "Automobilista 2 en RaceRoom, hardwaretests en doe-het-zelfprojecten."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Sim Racing Deutschland",
+   "url": "https://www.youtube.com/@SimRacing-Deutschland",
+   "lang": "de",
+   "kinds": [
+    "tips",
+    "reviews"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Tests, guides, tips and settings.",
+    "nl": "Tests, uitleg, tips en instellingen."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "GermanSimRacing",
+   "url": "https://www.youtube.com/germansimracing",
+   "lang": "de",
+   "kinds": [
+    "news",
+    "reviews"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Channel of GermanSimRacing.de: reviews and race highlights.",
+    "nl": "Kanaal van GermanSimRacing.de: reviews en racehoogtepunten."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "SimRacingKanal",
+   "url": "https://www.youtube.com/channel/UCo2xmxQ0Sevd_tl8s3DGn0Q",
+   "lang": "de",
+   "kinds": [
+    "races"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Sim racing streams and software tests.",
+    "nl": "Simrace-streams en softwaretests."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "iRacing",
+   "url": "https://www.youtube.com/@iRacingOfficial",
+   "lang": "en",
+   "kinds": [
+    "official"
+   ],
+   "games": [
+    "iracing"
+   ],
+   "desc": {
+    "en": "Official iRacing channel.",
+    "nl": "Officieel kanaal van iRacing."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Le Mans Ultimate",
+   "url": "https://www.youtube.com/@LeMansUltimate",
+   "lang": "en",
+   "kinds": [
+    "official"
+   ],
+   "games": [
+    "lmu"
+   ],
+   "desc": {
+    "en": "Official channel of Le Mans Ultimate.",
+    "nl": "Officieel kanaal van Le Mans Ultimate."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "RaceRoom",
+   "url": "https://www.youtube.com/@RaceRoomRacing",
+   "lang": "en",
+   "kinds": [
+    "official"
+   ],
+   "games": [
+    "raceroom"
+   ],
+   "desc": {
+    "en": "Official RaceRoom channel: DTM esports, car packs and updates.",
+    "nl": "Officieel kanaal van RaceRoom: DTM-esports, autopakketten en updates."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "BeamNG",
+   "url": "https://www.youtube.com/c/beamng",
+   "lang": "en",
+   "kinds": [
+    "official"
+   ],
+   "games": [
+    "beamng"
+   ],
+   "desc": {
+    "en": "Official BeamNG.drive channel.",
+    "nl": "Officieel kanaal van BeamNG.drive."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Assetto Corsa Official",
+   "url": "https://www.youtube.com/channel/UCgrlBI6OzHgVA-iVupI4TuQ",
+   "lang": "en",
+   "kinds": [
+    "official"
+   ],
+   "games": [
+    "ac",
+    "acc",
+    "ace"
+   ],
+   "desc": {
+    "en": "Official channel of the Assetto Corsa games.",
+    "nl": "Officieel kanaal van de Assetto Corsa-games."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Low Fuel Motorsport",
+   "url": "https://www.youtube.com/lowfuelmotorsport",
+   "lang": "en",
+   "kinds": [
+    "official",
+    "community"
+   ],
+   "games": [
+    "acc",
+    "ac",
+    "ace",
+    "raceroom",
+    "ams2"
+   ],
+   "desc": {
+    "en": "Online racing platform: race broadcasts and how to get started.",
+    "nl": "Online raceplatform: uitzendingen van races en uitleg om te beginnen."
+   },
+   "added": "2026-12-10"
+  }
+ ]
+}

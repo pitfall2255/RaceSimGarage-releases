@@ -31,6 +31,9 @@ Headlines from Steam for every game you own, plus sim racing sites such as Traxi
 
 ![News](docs/news.jpg)
 
+### YouTubers
+A guide to sim racing channels on YouTube: reviews and hardware, races, tips and coaching, news, communities and official game channels, in English, Dutch and German. Filter by type, language or your own games, let **Surprise me** pick a channel you don't know yet, star your favourites, or add a channel yourself. The list lives in [`channels.json`](channels.json) in this repository, so it grows without an app update. **Know a good channel?** [Suggest it](../../issues/new?title=Channel%20suggestion%3A%20).
+
 ### Shops
 - Search for a product **in dozens of European sim racing shops at once**, with photo, price and discount. Sort by lowest price or biggest discount.
 - **Price alert:** ring the bell on a product and you get a notification when its price drops.
