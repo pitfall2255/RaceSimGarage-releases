@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "updated": "2026-12-10",
  "channels": [
   {
@@ -623,6 +623,659 @@
    "desc": {
     "en": "Online racing platform: race broadcasts and how to get started.",
     "nl": "Online raceplatform: uitzendingen van races en uitleg om te beginnen."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Sim Racing Corner",
+   "url": "https://www.youtube.com/@SimRacingCorner",
+   "lang": "en",
+   "kinds": [
+    "reviews",
+    "tips"
+   ],
+   "games": [
+    "ac"
+   ],
+   "desc": {
+    "en": "Hardware reviews, modding, sim racing guides and racing.",
+    "nl": "Hardwarereviews, modden, uitleg over simracen en races."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "SimRacing604",
+   "url": "https://www.youtube.com/@SimRacing604",
+   "lang": "en",
+   "kinds": [
+    "races",
+    "tips"
+   ],
+   "games": [
+    "ac",
+    "ams2",
+    "rf2"
+   ],
+   "desc": {
+    "en": "Tips, challenges and racing in Assetto Corsa, Automobilista, rFactor and more.",
+    "nl": "Tips, uitdagingen en races in Assetto Corsa, Automobilista, rFactor en meer."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "OverTake",
+   "url": "https://www.youtube.com/@OverTake_gg",
+   "lang": "en",
+   "kinds": [
+    "news",
+    "community"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Sim racing news and community platform.",
+    "nl": "Simracenieuws en community-platform."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Race Beyond Matter",
+   "url": "https://www.youtube.com/@chepilevski",
+   "lang": "en",
+   "kinds": [
+    "races"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Sim racing and driving videos.",
+    "nl": "Video's over simracen en rijden."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "random callsign",
+   "url": "https://www.youtube.com/@randomcallsign",
+   "lang": "en",
+   "kinds": [
+    "reviews",
+    "races"
+   ],
+   "games": [
+    "ac"
+   ],
+   "desc": {
+    "en": "Equipment reviews, Assetto Corsa mods and racing, including the unconventional.",
+    "nl": "Reviews van spullen, Assetto Corsa-mods en races, ook de ongewone."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "GPLaps",
+   "url": "https://www.youtube.com/@GPLaps",
+   "lang": "en",
+   "kinds": [
+    "reviews",
+    "races"
+   ],
+   "games": [
+    "gtr2",
+    "rf2"
+   ],
+   "desc": {
+    "en": "Classic racing sims, vintage racing, history and reviews.",
+    "nl": "Klassieke racesims, historisch racen, geschiedenis en reviews."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "James Baldwin",
+   "url": "https://www.youtube.com/@Jaaames",
+   "lang": "en",
+   "kinds": [
+    "races"
+   ],
+   "games": [
+    "iracing"
+   ],
+   "desc": {
+    "en": "Racing in the virtual and real world; sim racer for Verstappen Sim Racing.",
+    "nl": "Racen in de virtuele en echte wereld; simracer bij Verstappen Sim Racing."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Danny Lee",
+   "url": "https://www.youtube.com/@dannyleeracing",
+   "lang": "en",
+   "kinds": [
+    "reviews",
+    "tips"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Sim racing videos and reviews to help you enjoy the hobby.",
+    "nl": "Simrace-video's en reviews om meer uit je hobby te halen."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "OC Racing",
+   "url": "https://www.youtube.com/@OCRacing",
+   "lang": "en",
+   "kinds": [
+    "tips",
+    "reviews"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Quick, concise sim racing videos.",
+    "nl": "Korte, duidelijke simrace-video's."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Karl Gosling",
+   "url": "https://www.youtube.com/@KarlGosling",
+   "lang": "en",
+   "kinds": [
+    "reviews",
+    "races"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Sim racing and virtual reality.",
+    "nl": "Simracen en virtual reality."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "SimRacingSetups",
+   "url": "https://www.youtube.com/@SimRacingSetups",
+   "lang": "en",
+   "kinds": [
+    "tips"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Car setups from the F1 game community.",
+    "nl": "Auto-setups uit de community van de F1-games."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Daniel Morad",
+   "url": "https://www.youtube.com/@DanielMorad",
+   "lang": "en",
+   "kinds": [
+    "races",
+    "tips"
+   ],
+   "games": [
+    "iracing"
+   ],
+   "desc": {
+    "en": "Two-time Rolex 24 winner who also sim races.",
+    "nl": "Tweevoudig winnaar van de Rolex 24 die ook simracet."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Nicki Thiim",
+   "url": "https://www.youtube.com/@NickiThiim-DanskyJR",
+   "lang": "en",
+   "kinds": [
+    "races"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Danish pro driver DanskyJR on sim racing and real racing.",
+    "nl": "De Deense coureur DanskyJR over simracen en echt racen."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Ermz",
+   "url": "https://www.youtube.com/@Ermz",
+   "lang": "en",
+   "kinds": [
+    "races"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Sim racing and motorsport with a dose of sarcasm.",
+    "nl": "Simracen en motorsport met een flinke dosis sarcasme."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "aarava",
+   "url": "https://www.youtube.com/@aarava",
+   "lang": "en",
+   "kinds": [
+    "races"
+   ],
+   "games": [],
+   "desc": {
+    "en": "F1 game content, career mode and general racing.",
+    "nl": "Content over de F1-games, carrièremodus en racen in het algemeen."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Marcel Kiefer",
+   "url": "https://www.youtube.com/@MarcelKiefer",
+   "lang": "de",
+   "kinds": [
+    "races"
+   ],
+   "games": [],
+   "desc": {
+    "en": "F1 esports champion 2020.",
+    "nl": "F1-esportskampioen van 2020."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Brendon Leigh",
+   "url": "https://www.youtube.com/@BrendonLeigh",
+   "lang": "en",
+   "kinds": [
+    "tips"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Double F1 sim racing world champion sharing what helped him win.",
+    "nl": "Tweevoudig wereldkampioen F1-simracen deelt wat hem liet winnen."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Rudy van Buren",
+   "url": "https://www.youtube.com/@RudyvanBuren",
+   "lang": "en",
+   "kinds": [
+    "races"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Dutch sim racer who became a real racing and simulator driver.",
+    "nl": "Nederlandse simracer die echte coureur en simulatorcoureur werd."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Atze Kerkhof",
+   "url": "https://www.youtube.com/@AtzeKerkhof",
+   "lang": "en",
+   "kinds": [
+    "races"
+   ],
+   "games": [],
+   "desc": {
+    "en": "From sim racing to real racing.",
+    "nl": "Van simracen naar echt racen."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Hymo Hotlaps",
+   "url": "https://www.youtube.com/@HYMOSetups",
+   "lang": "en",
+   "kinds": [
+    "tips"
+   ],
+   "games": [
+    "iracing",
+    "lmu",
+    "acc"
+   ],
+   "desc": {
+    "en": "Setup provider: hotlaps for iRacing, Le Mans Ultimate, F1 and ACC.",
+    "nl": "Setupmaker: snelle rondes in iRacing, Le Mans Ultimate, F1 en ACC."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "GO Setups",
+   "url": "https://www.youtube.com/@GOSetups",
+   "lang": "en",
+   "kinds": [
+    "tips"
+   ],
+   "games": [
+    "lmu",
+    "iracing",
+    "acc",
+    "ac",
+    "ams2"
+   ],
+   "desc": {
+    "en": "Setups by esports drivers for LMU, iRacing, F1, ACC, AC and AMS2.",
+    "nl": "Setups van esportscoureurs voor LMU, iRacing, F1, ACC, AC en AMS2."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Craig's Setup Shop",
+   "url": "https://www.youtube.com/@CraigsSetupShop",
+   "lang": "en",
+   "kinds": [
+    "tips"
+   ],
+   "games": [
+    "iracing"
+   ],
+   "desc": {
+    "en": "iRacing setups and laps.",
+    "nl": "iRacing-setups en rondes."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Track Titan",
+   "url": "https://www.youtube.com/@TrackTitan",
+   "lang": "en",
+   "kinds": [
+    "tips"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Coaching and data analysis to make you faster.",
+    "nl": "Coaching en data-analyse om sneller te worden."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Sampsoid",
+   "url": "https://www.youtube.com/@Sampsoid",
+   "lang": "en",
+   "kinds": [
+    "reviews",
+    "tips",
+    "races"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Streams, reviews, how-to guides and interviews.",
+    "nl": "Streams, reviews, uitleg en interviews."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Knee Pit Gaming",
+   "url": "https://www.youtube.com/@KneePitGaming",
+   "lang": "en",
+   "kinds": [
+    "tips"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Car setups and wheel settings explained.",
+    "nl": "Uitleg over setups en stuurinstellingen."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "DigiProst",
+   "url": "https://www.youtube.com/@DigiProst",
+   "lang": "es",
+   "kinds": [
+    "races",
+    "reviews"
+   ],
+   "games": [
+    "ac",
+    "rf2",
+    "ams2"
+   ],
+   "desc": {
+    "en": "Spanish channel about driving sims: Assetto Corsa, rFactor 2, Automobilista and more.",
+    "nl": "Spaans kanaal over racesims: Assetto Corsa, rFactor 2, Automobilista en meer."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Sir Spats Gaming",
+   "url": "https://www.youtube.com/@SirSpatsGaming",
+   "lang": "en",
+   "kinds": [
+    "reviews",
+    "tips"
+   ],
+   "games": [
+    "ac"
+   ],
+   "desc": {
+    "en": "Assetto Corsa mods, tracks, CSP updates and guides.",
+    "nl": "Assetto Corsa-mods, circuits, CSP-updates en uitleg."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "HokiHoshi",
+   "url": "https://www.youtube.com/@HokiHoshi",
+   "lang": "en",
+   "kinds": [
+    "races"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Car stuff in racing games.",
+    "nl": "Autodingen in racegames."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "CToretto",
+   "url": "https://www.youtube.com/@CToretto",
+   "lang": "en",
+   "kinds": [
+    "races"
+   ],
+   "games": [
+    "ac"
+   ],
+   "desc": {
+    "en": "Sim drifting and track building for Assetto Corsa.",
+    "nl": "Simdriften en circuits bouwen voor Assetto Corsa."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "FailRace",
+   "url": "https://www.youtube.com/@FailRace",
+   "lang": "en",
+   "kinds": [
+    "races"
+   ],
+   "games": [
+    "beamng"
+   ],
+   "desc": {
+    "en": "Cars raced, rolled and crashed in crazy challenges.",
+    "nl": "Auto's racen, rollen en crashen in gekke uitdagingen."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Goosiest",
+   "url": "https://www.youtube.com/@Goosiest",
+   "lang": "en",
+   "kinds": [
+    "races"
+   ],
+   "games": [
+    "ac",
+    "carx"
+   ],
+   "desc": {
+    "en": "Drifting with sim gear in drift games.",
+    "nl": "Driften met simgear in driftgames."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Kame Trick",
+   "url": "https://www.youtube.com/@KameTrick",
+   "lang": "en",
+   "kinds": [
+    "tips"
+   ],
+   "games": [
+    "ac"
+   ],
+   "desc": {
+    "en": "Learn drifting, in real cars and in simulators.",
+    "nl": "Leer driften, in echte auto's en in simulators."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "RALLY Technical",
+   "url": "https://www.youtube.com/@RallyTechnical",
+   "lang": "en",
+   "kinds": [
+    "tips"
+   ],
+   "games": [
+    "wrc",
+    "dr2",
+    "rbr"
+   ],
+   "desc": {
+    "en": "Car setups and wheel settings for rally games.",
+    "nl": "Setups en stuurinstellingen voor rallygames."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "RON",
+   "url": "https://www.youtube.com/@RonReviewt",
+   "lang": "de",
+   "kinds": [
+    "reviews"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Sim racing hardware, gaming and VR.",
+    "nl": "Simrace-hardware, gaming en VR."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "pixelconnect",
+   "url": "https://www.youtube.com/@Pixelconnect",
+   "lang": "de",
+   "kinds": [
+    "reviews",
+    "tips"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Tutorials and reviews of the latest sim racing hardware.",
+    "nl": "Uitleg en reviews van de nieuwste simrace-hardware."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "VCO Esports",
+   "url": "https://www.youtube.com/@VCOEsports",
+   "lang": "en",
+   "kinds": [
+    "community"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Organiser of sim racing esports competitions.",
+    "nl": "Organisator van simrace-esportscompetities."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Reiza Studios",
+   "url": "https://www.youtube.com/@ReizaStudios",
+   "lang": "en",
+   "kinds": [
+    "official"
+   ],
+   "games": [
+    "ams2",
+    "ams"
+   ],
+   "desc": {
+    "en": "Official channel of the makers of Automobilista 2.",
+    "nl": "Officieel kanaal van de makers van Automobilista 2."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "MuYe",
+   "url": "https://www.youtube.com/@Muye",
+   "lang": "en",
+   "kinds": [
+    "races"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Funny racing game videos.",
+    "nl": "Grappige video's over racegames."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Neilogical",
+   "url": "https://www.youtube.com/@Neilogical",
+   "lang": "en",
+   "kinds": [
+    "races"
+   ],
+   "games": [
+    "beamng"
+   ],
+   "desc": {
+    "en": "BeamNG.drive videos.",
+    "nl": "Video's over BeamNG.drive."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Tidgney",
+   "url": "https://www.youtube.com/@Tidgney",
+   "lang": "en",
+   "kinds": [
+    "races"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Mostly Gran Turismo, plus other racing games.",
+    "nl": "Vooral Gran Turismo, plus andere racegames."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "Mistah_MCA",
+   "url": "https://www.youtube.com/@MistahMCA",
+   "lang": "en",
+   "kinds": [
+    "races"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Racing games played at an okay level, by his own account.",
+    "nl": "Racegames op een 'oké' niveau, zegt hij zelf."
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "name": "MOZA Racing",
+   "url": "https://www.youtube.com/@MOZARacing",
+   "lang": "en",
+   "kinds": [
+    "official"
+   ],
+   "games": [],
+   "desc": {
+    "en": "Official channel of hardware maker MOZA Racing.",
+    "nl": "Officieel kanaal van hardwaremaker MOZA Racing."
    },
    "added": "2026-12-10"
   }
